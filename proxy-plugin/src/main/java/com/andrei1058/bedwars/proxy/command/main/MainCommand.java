@@ -38,7 +38,7 @@ public class MainCommand extends ParentCommand {
 
         s.sendMessage(" ");
         s.sendMessage("§8§l|-" + " §6" + BedWarsProxy.getPlugin().getDescription().getName() + " v" + BedWarsProxy.getPlugin().getDescription().getVersion() + " §7- §cCommands");
-        s.sendMessage(" ");
+        s.sendMessage("Bedwars by Trystage - Atri Shop Edition");
         if (hasSubCommand("gui")) {
             p.spigot().sendMessage(BedWarsProxy.createTC(Language.getMsg(p, Messages.COMMAND_GUI_DISPLAY), "/bw gui", Language.getMsg(p, Messages.COMMAND_GUI_HOVER)));
         }

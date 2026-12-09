@@ -58,7 +58,7 @@ public abstract class ParentCommand extends Command {
                 if (sb.hasPermission(s)) sub.add(sb.getName());
             }
             return sub;
-        } else if (args.length == 2) {
+        } else if (args.length >= 2) {
             if (hasSubCommand(args[0])) {
                 return getSubCommand(args[0]).tabComplete(s, alias, args, location);
             }

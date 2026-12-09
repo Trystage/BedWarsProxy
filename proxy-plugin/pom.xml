@@ -28,14 +28,18 @@
         <repository>
             <id>alessiodp-repo</id>
             <url>https://repo.alessiodp.com/releases/</url>
-        </repository>
+<!--        </repository>-->
+<!--        <repository>-->
+<!--            <id>andrei1058-repo</id>-->
+<!--            <url>https://repo.andrei1058.dev/releases</url>-->
+<!--        </repository>-->
+<!--        <repository>-->
+<!--            <id>andrei1058-repo2</id>-->
+<!--            <url>https://repo.andrei1058.dev/snapshots/</url>-->
+<!--        </repository>-->
         <repository>
-            <id>andrei1058-repo</id>
-            <url>https://repo.andrei1058.dev/releases</url>
-        </repository>
-        <repository>
-            <id>andrei1058-repo2</id>
-            <url>https://repo.andrei1058.dev/snapshots/</url>
+            <id>trystage-releases</id>
+            <url>https://maven.trystage.cn/repository/maven-releases/</url>
         </repository>
     </repositories>
 

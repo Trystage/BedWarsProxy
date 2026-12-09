@@ -28,7 +28,7 @@
         <repository>
             <id>alessiodp-repo</id>
             <url>https://repo.alessiodp.com/releases/</url>
-<!--        </repository>-->
+        </repository>
 <!--        <repository>-->
 <!--            <id>andrei1058-repo</id>-->
 <!--            <url>https://repo.andrei1058.dev/releases</url>-->
